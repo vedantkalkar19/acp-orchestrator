@@ -51,7 +51,7 @@ Point your ACP host to launch:
   "name": "acp-orchestrator",
   "command": "node",
   "args": [
-    "C:/Users/vnkal/Documents/projects/TP/Agents and scraper/dist/cli.js",
+    "C:/Users/dist/cli.js",
     "--acp"
   ]
 }
