@@ -1,0 +1,25 @@
+{
+  "master": {
+    "name": "master-planner",
+    "description": "Main master node that plans and delegates to slaves (set mode to 'acp' to use an external ACP agent)",
+    "mode": "builtin"
+  },
+  "slaves": [
+    {
+      "name": "coder",
+      "description": "ACP-compatible coding agent",
+      "mode": "acp",
+      "command": "claude-code-acp",
+      "args": [],
+      "shellVisibility": "headless"
+    },
+    {
+      "name": "shell-worker",
+      "description": "Runs shell tasks in a separate PowerShell/POSIX shell",
+      "mode": "shell",
+      "shellVisibility": "headless"
+    }
+  ],
+  "defaultShellVisibility": "headless",
+  "maxConcurrency": 3
+}

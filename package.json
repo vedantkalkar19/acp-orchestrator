@@ -1,0 +1,26 @@
+{
+  "name": "acp-orchestrator",
+  "version": "0.1.0",
+  "description": "Master-Slave Agent Orchestrator compatible with T3 Code, Orca, Herdr, and ACP environments",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "bin": {
+    "acp-orchestrator": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "acp": "node dist/cli.js --acp",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
