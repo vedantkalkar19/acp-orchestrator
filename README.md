@@ -41,7 +41,7 @@ In the REPL or from an ACP client, you can target specific slaves using `@<slave
 Point your ACP host to launch:
 
 - **Command**: `node`
-- **Args**: `["C:/Users/vnkal/Documents/projects/TP/Agents and scraper/dist/cli.js", "--acp"]`
+- **Args**: `["C:/Users/dist/cli.js", "--acp"]`
 - **Transport**: `stdio` (NDJSON)
 
 ### Example ACP Agent Entry (T3 Code / Orca / Herdr / Zed)
